@@ -1,0 +1,32 @@
+# Vercel
+.vercel
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+*.db
+
+# Node
+node_modules/
+frontend/dist/
+
+# Uploads (local-only)
+backend/uploads/
+
+# Logs
+*.log
+backend-server.err.log
+backend-server.out.log
+frontend-server.err.log
+frontend-server.out.log
+
+# OS
+.DS_Store
+Thumbs.db
